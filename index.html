@@ -1,0 +1,67 @@
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>М’ясо від виробника</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>М’ясо від виробника</h1>
+      <p>Свіже, натуральне та смачне м’ясо з доставкою або самовивозом</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about">
+      <h2>Про нас</h2>
+      <p>
+        Ми пропонуємо свіже м’ясо без посередників. Продукція завжди свіжа, 
+        перевірена та якісна. Ви можете замовити доставку прямо додому 
+        або забрати товар самостійно.
+      </p>
+    </section>
+
+    <section class="order">
+      <h2>Зробити замовлення</h2>
+      <form action="https://formspree.io/f/xanpjyyo" method="POST">
+        
+        <label for="name">Ваше ім’я:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Телефон:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label>Оберіть м’ясо:</label>
+        <div class="checkbox-group">
+          <label><input type="checkbox" name="meat[]" value="Свинина"> Свинина</label>
+          <label><input type="checkbox" name="meat[]" value="Яловичина"> Яловичина</label>
+          <label><input type="checkbox" name="meat[]" value="Курятина"> Курятина</label>
+          <label><input type="checkbox" name="meat[]" value="Індичка"> Індичка</label>
+          <label><input type="checkbox" name="meat[]" value="Баранина"> Баранина</label>
+        </div>
+
+        <label>Спосіб отримання:</label>
+        <select name="delivery" required>
+          <option value="Доставка">Доставка</option>
+          <option value="Самовивіз">Самовивіз</option>
+        </select>
+
+        <label for="comment">Коментар:</label>
+        <textarea id="comment" name="comment" rows="4"></textarea>
+
+        <button type="submit">Надіслати замовлення</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>📞 Телефон: +380 99 961 04 43 | 📍 Адреса: м. Кропивницький, вул. Яновського, 16</p>
+      <p>&copy; 2025 М’ясо від виробника</p>
+    </div>
+  </footer>
+</body>
+</html>
+
